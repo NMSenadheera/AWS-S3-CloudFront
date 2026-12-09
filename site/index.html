@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple static website showcasing an automated AWS hosting pipeline with S3, CloudFront, Route 53, and GitHub Actions.">
+  <title>Hello from AWS | Static Hosting Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site header and in-page navigation -->
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Hello from AWS home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Static Hosting Demo</span>
+      </a>
+      <div class="nav-links">
+        <a href="#deployment">Deployment</a>
+        <a href="#technology">Tech used</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Introductory hero -->
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> A tiny site, delivered globally</p>
+        <h1 id="hero-title">Hello from <span>AWS</span></h1>
+        <p class="hero-description">This site is served via S3, CloudFront, and Route 53, and deployed automatically with GitHub Actions.</p>
+        <a class="button" href="#deployment">See how it works <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="hero-note" aria-label="Hosting summary">
+        <p class="note-label">LIVE FROM THE CLOUD</p>
+        <div class="cloud-icon" aria-hidden="true">☁</div>
+        <p class="note-title">A simple path<br>from push to page.</p>
+        <p class="note-detail">Static files. Global delivery. Automatic updates.</p>
+      </aside>
+    </section>
+
+    <!-- Deployment pipeline -->
+    <section class="section section-muted" id="deployment" aria-labelledby="deployment-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">From code to browser</p>
+          <h2 id="deployment-title">How this site is deployed</h2>
+          <p>One push kicks off the whole journey, all the way to your screen.</p>
+        </div>
+        <ol class="pipeline" aria-label="Deployment pipeline">
+          <li><span class="pipeline-number">01</span><span class="pipeline-name">GitHub push</span></li>
+          <li><span class="pipeline-number">02</span><span class="pipeline-name">GitHub Actions</span></li>
+          <li><span class="pipeline-number">03</span><span class="pipeline-name">S3</span></li>
+          <li><span class="pipeline-number">04</span><span class="pipeline-name">CloudFront</span></li>
+          <li><span class="pipeline-number">05</span><span class="pipeline-name">Route 53</span></li>
+          <li><span class="pipeline-number">06</span><span class="pipeline-name">You</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Services and tools used -->
+    <section class="section container" id="technology" aria-labelledby="technology-title">
+      <div class="section-heading">
+        <p class="eyebrow">The building blocks</p>
+        <h2 id="technology-title">Tech used</h2>
+        <p>Four services working together to keep this site fast, secure, and easy to update.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <span class="card-icon icon-storage" aria-hidden="true">01</span>
+          <h3>Amazon S3</h3>
+          <p>Stores the site’s static files as a durable, highly available origin.</p>
+        </article>
+        <article class="tech-card">
+          <span class="card-icon icon-delivery" aria-hidden="true">02</span>
+          <h3>CloudFront</h3>
+          <p>Delivers cached content from edge locations for a fast experience worldwide.</p>
+        </article>
+        <article class="tech-card">
+          <span class="card-icon icon-domain" aria-hidden="true">03</span>
+          <h3>Route 53</h3>
+          <p>Routes the custom domain to CloudFront, with ACM providing HTTPS certificates.</p>
+        </article>
+        <article class="tech-card">
+          <span class="card-icon icon-automation" aria-hidden="true">04</span>
+          <h3>GitHub Actions</h3>
+          <p>Automates deployment whenever a change is pushed to the repository.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with dynamically updated copyright year -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="current-year">2026</span> Static Hosting Demo <span class="footer-divider" aria-hidden="true">·</span> Made for the cloud.</p>
+      <a href="https://github.com/NMSenadheera/AWS-S3-CloudFront">View the project on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

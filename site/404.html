@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The page you’re looking for could not be found. Return to the AWS static hosting demo homepage.">
+  <title>Page not found | Static Hosting Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Matching header and navigation for the not-found page -->
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Hello from AWS home">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>Static Hosting Demo</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html#deployment">Deployment</a>
+        <a href="index.html#technology">Tech used</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Friendly error message and way home -->
+  <main class="not-found container">
+    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> 404 · Nothing to see here</p>
+    <h1>Page not found</h1>
+    <p class="not-found-copy">Looks like this page took a detour into the cloud. Let’s get you back on track.</p>
+    <a class="button" href="index.html"><span aria-hidden="true">←</span> Back to home</a>
+  </main>
+
+  <!-- Consistent site footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="current-year">2026</span> Static Hosting Demo <span class="footer-divider" aria-hidden="true">·</span> Made for the cloud.</p>
+      <a href="https://github.com/YOUR_USER/YOUR_REPO">View the project on GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
