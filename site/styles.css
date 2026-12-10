@@ -6,8 +6,8 @@
   --color-surface-muted: #edf2f8;
   --color-text: #172338;
   --color-muted: #53647a;
-  --color-primary: #e01749;
-  --color-primary-hover: #0cc340;
+  --color-primary: #78adff;
+  --color-primary-hover: #9ac1ff;
   --color-border: #dce4ee;
   --color-accent: #12a98b;
   --space-1: 0.5rem;
@@ -466,8 +466,8 @@ h1 span {
     --color-surface-muted: #1d2b3a;
     --color-text: #edf3fa;
     --color-muted: #b4c1d0;
-    --color-primary: #e01749;
-    --color-primary-hover: #0cc340;
+    --color-primary: #78adff;
+    --color-primary-hover: #9ac1ff;
     --color-border: #304154;
     --color-accent: #5fe0bd;
   }
